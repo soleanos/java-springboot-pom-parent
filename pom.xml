@@ -37,7 +37,7 @@
         <archunit.version>1.5.1</archunit.version>
         <wiremock-spring.version>4.4.3</wiremock-spring.version>
         <avro.version>1.12.2</avro.version>
-        <openapi-generator.version>7.27.0</openapi-generator.version>
+        <openapi-generator.version>7.28.0</openapi-generator.version>
         <jacoco.version>0.8.16</jacoco.version>
         <pitest.version>1.25.5</pitest.version>
         <pitest-junit5.version>1.2.3</pitest-junit5.version>
