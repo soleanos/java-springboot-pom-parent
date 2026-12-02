@@ -1,0 +1,26 @@
+name: Maven CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+          cache-dependency-path: '**/pom.xml'
+      - name: Install parent
+        run: mvn -B -ntp clean install
+      - name: Verify REST API
+        run: mvn -B -ntp -f example-api/pom.xml clean verify -Pintegration-tests,coverage,mockito-agent
+      - name: Verify batch
+        run: mvn -B -ntp -f example-batch/pom.xml clean verify -Pintegration-tests,coverage,mockito-agent
