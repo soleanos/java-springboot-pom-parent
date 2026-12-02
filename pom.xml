@@ -42,7 +42,7 @@
         <pitest.version>1.25.5</pitest.version>
         <pitest-junit5.version>1.2.3</pitest-junit5.version>
         <dependency-check.version>13.0.0</dependency-check.version>
-        <enforcer.version>3.6.3</enforcer.version>
+        <enforcer.version>3.7.0</enforcer.version>
 
         <!-- Propriétés vides pour la résolution tardive Surefire/Failsafe. -->
         <argLine></argLine>
